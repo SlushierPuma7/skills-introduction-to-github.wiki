@@ -30,7 +30,6 @@
             <li>
 <img width="448" alt="Screenshot 2023-09-07 at 2 24 48 PM" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/ea67d60a-8d1b-47d2-8daa-0deb1551bcdb">
 <img width="351" alt="Screenshot 2023-09-07 at 2 36 39 PM" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/d09eef00-6b82-47be-8787-f1eaa2c50399">
-
 </li>
         </ol>
     </body>
