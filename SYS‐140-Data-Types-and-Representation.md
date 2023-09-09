@@ -39,5 +39,11 @@
             <li>Chipsets: Allows certain features on the computer. It controls Motherboard memory, type of RAM, and motherboard 
             compatibility.</li>
         </ul>
+        <p><b>Data Types and Representation</b></p>
+        <ul>
+            <li>ASCII: requires seven bits for each character.</li>
+            <li>EBCDIC: 8-bit coding system that has 4 zone bits. EBCDIC stands for Extended Binary Coded Decimal Interchange Code.</li>
+            <li></li>
+        </ul>
     </body>
 </html>
