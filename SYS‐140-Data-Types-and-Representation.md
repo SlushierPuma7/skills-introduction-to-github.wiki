@@ -43,7 +43,6 @@
         <ul>
             <li>ASCII: requires seven bits for each character.</li>
             <li>EBCDIC: 8-bit coding system that has 4 zone bits. EBCDIC stands for Extended Binary Coded Decimal Interchange Code.</li>
-            <li></li>
         </ul>
     </body>
 </html>
