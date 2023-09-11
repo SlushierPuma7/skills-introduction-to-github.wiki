@@ -30,7 +30,35 @@
             <li>
 <img width="448" alt="Screenshot 2023-09-07 at 2 24 48 PM" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/ea67d60a-8d1b-47d2-8daa-0deb1551bcdb">
 <img width="351" alt="Screenshot 2023-09-07 at 2 36 39 PM" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/d09eef00-6b82-47be-8787-f1eaa2c50399">
-</li>
+            </li>
+        </ol>
+        <h1>Cpu and Motherboard lab</h1>
+        <ol>
+            <li>The clock speed of this processor is 1.61 GHz</li>
+            <li>There are three caches, L1(384 KB), L2(1.5 MB), and L3(12.0 MB),</li>
+            <li>The maximum amount of ram for this CPU is 64 GB.</li>
+            <li>1 thread, 26 CPU%, 137 H/s</li>
+            <li>2 threads, 46 CPU%, 252 H/s</li>
+            <li>3 threads, 66 CPU%, 343 H/s</li>
+            <li>4 threads, 81 CPU%, 395 H/s</li>
+            <li>5 threads, 96 CPU%, 426 H/s</li>
+            <li>6 threads, 100 CPU%, 435 H/s</li>
+            <li>It took 6 threads to reach 100% CPU Utilization</li>
+            <li>The speed does not increase, it probably doesn't increase because the heat reached a certain threshold and the CPU wouldn't let it go any further. </li>
+            <li>1 thread, 28% CPU, 136 H/s</li>
+            <li>2 threads, 46% CPU, 249 H/s</li>
+            <li>3 threads, 68% CPU, 336 H/s</li>
+            <li>4 threads, 87% CPU, 407 H/s</li>
+            <li>5 threads, 96% CPU, 422 H/s</li>
+            <li>6 threads, 100% CPU, 430 H/s</li>
+            <li>The YouTube video didn't affect the CPU utilization.</li>
+            <li>What is the device: Xbox series X</li>
+            <li>Clock Speed:3.8 GHz</li>
+            <li>Cores: 8</li>
+            <li>Cache: L1(32 KB), L2(5 MB), and L3(16 MB)</li>
+            <li>The clock speed is faster for the Xbox by around 2.5x, the l1 chip is smaller by a very small amount, the L2 chip is bigger by about 3.5 MB, and the L3 chip is bigger by about 4 MB. The Xbox also has 8 cores compared to the desktop having 6.</li>
+            <li>http://www.redgamingtech.com/xbox-series-x-hot-chips-analysis-part-1-gpu-cpu-overview/#:~:text=The%20Xbox%20Series%20X%20has%20retained%20the%20512KB%20of%20L2,8%20core%20Ryzen%207%203700X).
+            </li>
         </ol>
     </body>
 </html>
