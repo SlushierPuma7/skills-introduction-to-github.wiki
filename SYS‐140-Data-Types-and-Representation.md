@@ -45,5 +45,24 @@
             <li>EBCDIC: 8-bit coding system that has 4 zone bits. EBCDIC stands for Extended Binary Coded Decimal Interchange Code.</li>
             <li>Data isn't deleted, just overwritten. When you hit delete, it's just removed from the storage system. If you want to get it back, you have to stop the disk and search for it.</li>
         </ul>
+        <p><b>CPU Processors</b></p>
+        <ul>
+            <li>The clock sends out pulses to tell each program how fast it can run</li>
+            <li>Limit the pulses to prevent overheating.</li>
+            <li>More frequency means faster transferring,</li>
+            <li>The limit is heat for the clock.</li>
+            <li>CPU cooling is the hardest part.</li>
+            <li>
+<img width="185" alt="Screenshot 2023-09-11 at 1 10 55 PM" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/348bea4b-c5a5-48a0-bdab-90253969488e">
+            </li>
+            <li>There are 5 steps to the clock cycle: Instruction Fetch, Instruction Decode, Opened Fetch, Execute, and Store.</li>
+            <li>
+<img width="618" alt="Screenshot 2023-09-11 at 1 16 41 PM" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/d6b216bb-5244-46be-8f51-ccff4ef8bc49">
+            </li>
+            <li>As you go up, the faster it gets. The computer is guessing what information is going to be used and moves information throughout L1, L2, and L3.</li>
+            <li>Registers are high-speed storage space within the processor. It can temporarily hold data as instructions are decoded and executed.</li>
+            <li>Operations are done at separate times. It runs so quickly that we believe that it is all happening at the same time, but in reality, it's spending very minimal milliseconds on each process.</li>
+            <li></li>
+        </ul>
     </body>
 </html>
