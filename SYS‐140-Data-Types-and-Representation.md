@@ -43,6 +43,7 @@
         <ul>
             <li>ASCII: requires seven bits for each character.</li>
             <li>EBCDIC: 8-bit coding system that has 4 zone bits. EBCDIC stands for Extended Binary Coded Decimal Interchange Code.</li>
+            <li>Data isn't deleted, just overwritten. When you hit delete, it's just removed from the storage system. If you want to get it back, you have to stop the disk and search for it.</li>
         </ul>
     </body>
 </html>
