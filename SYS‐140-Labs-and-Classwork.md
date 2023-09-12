@@ -59,6 +59,8 @@
             <li>The clock speed is faster for the Xbox by around 2.5x, the l1 chip is smaller by a very small amount, the L2 chip is bigger by about 3.5 MB, and the L3 chip is bigger by about 4 MB. The Xbox also has 8 cores compared to the desktop having 6.</li>
             <li>http://www.redgamingtech.com/xbox-series-x-hot-chips-analysis-part-1-gpu-cpu-overview/#:~:text=The%20Xbox%20Series%20X%20has%20retained%20the%20512KB%20of%20L2,8%20core%20Ryzen%207%203700X).
             </li>
+            <li>There are currently more tablets in the world than there are servers, so for mass production's sake, Companies would choose the cheaper option, Celeron, which will allow for more tablets to be put into the market. If a $2,065 processor was put in a tablet, the tablet would be over 2500 dollars which not a lot of people can afford. So for the sake of the people and the company, it's better to use a cheaper inferior processor than to use an expensive processor meant for storing, sending, and receiving data.</li>
+            <li>The Xeon had 24 cores as the Celeron only has 5 cores. The Xeon processor has 8 memory channels and the Celeron processor only has 2.</li>
         </ol>
     </body>
 </html>
