@@ -62,7 +62,35 @@
             <li>As you go up, the faster it gets. The computer is guessing what information is going to be used and moves information throughout L1, L2, and L3.</li>
             <li>Registers are high-speed storage space within the processor. It can temporarily hold data as instructions are decoded and executed.</li>
             <li>Operations are done at separate times. It runs so quickly that we believe that it is all happening at the same time, but in reality, it's spending very minimal milliseconds on each process.</li>
-            <li></li>
+        </ul>
+        <p><b>Memory</b></p>
+        <ul>
+            <li>There are two main types of memory, random-Access Memory(RAM) and Read-Only Memory(ROM).</li>
+            <li>Ram is found on adapters, it can be changed, it's volatile( data leaves when there is no power), holds running applications, it's found on the motherboard, and stores part of the running OS.</li>
+            <li>ROM is also found on adapters, but it can't be changed and it retains data even when there is no power.</li>
+            <li>There are two major types of RAM, Dynamic RAM(DRAM) and Static RAM(SRAM).</li>
+            <li>DRAM is cheaper than SRAM, but it's slower. DRAM has a refresh, the refresh is one of the reasons why DRAM is slower. Dram also leaks out information over time  and the information, 1's and 0's, are overwritten periodically to the memory chip by the refresh process.</li>
+            <li> Most memory on the motherboard is DRAM, but a tiny amount of SRAM can be located in the processor, outside, in the process or house, and sometimes on the motherboard.</li>
+            <li>SRAM is also known as cache memory.</li>
+            <li>Memory physical packaging has evolved from a Dual In-line Package(DIP) and was used for DRAM on the oldest motherboards. Single In-line Memory Module(SIMM) is what came next. Next came the Dual In-line Memory Module(DIMM) which is what is still used today. It has 168, 184, 240, or 288 pins.</li>
+            <li>
+<img width="585" alt="Screenshot 2023-09-13 at 10 49 52 AM" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/b3b72bc8-c228-4264-90e7-76dad83ff13d">
+            </li>
+            <li>The chipset determines if a motherboard supports faster memory chips.</li>
+            <li>DDR#-n: n/2 = front side bus</li>
+            <li>PC#-n: n = theoretical bandwidth of the memory chip in MB/s.</li>
+            <li>
+<img width="690" alt="Screenshot 2023-09-13 at 11 15 39 AM" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/ceb05e09-ba71-43f6-b1b8-95828ee630db">
+            </li>
+            <li>Virtual Memory: method of using a hard drive space as if it were RAM. allows for larger applications to run and run multiple applications simultaneously.</li>
+            <li>Swap File: block of hard drive space that is used like RAM by applications</li>
+            <li>Pages: memory spaces divided into 4KB blocks of memory</li>
+            <li>Task manager is used to monitor memory usage. Task Manager has graphs that visually demonstrate the CPU and memory usage.</li>
+            <li>In use: Amount of memory currently being used</li>
+            <li>Modified: Memory that holds data that must be written to the drive before the memory location can be used by something else.</li>
+            <li>Standby: Amount of memory that is cached and currently is not being used.</li>
+            <li>Free: Available memory to be used.</li>
+            <li>Flash Memory: type of nonvolatile, solid-state memory that continues to hold data even when the computer is turned off.</li>
         </ul>
     </body>
 </html>
