@@ -62,5 +62,15 @@
             <li>There are currently more tablets in the world than there are servers, so for mass production's sake, Companies would choose the cheaper option, Celeron, which will allow for more tablets to be put into the market. If a $2,065 processor was put in a tablet, the tablet would be over 2500 dollars which not a lot of people can afford. So for the sake of the people and the company, it's better to use a cheaper inferior processor than to use an expensive processor meant for storing, sending, and receiving data.</li>
             <li>The Xeon had 24 cores as the Celeron only has 5 cores. The Xeon processor has 8 memory channels and the Celeron processor only has 2.</li>
         </ol>
+        <p><b>CPU Lab</b></p>
+        <ol>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ol>
     </body>
 </html>
