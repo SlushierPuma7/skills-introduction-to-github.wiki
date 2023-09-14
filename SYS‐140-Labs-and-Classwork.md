@@ -70,6 +70,7 @@
 <img width="180" alt="CPULab3" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/cc77d3ef-5e83-4c60-845c-556be4551319">
             <li>
 <img width="547" alt="CPULab4-1" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/cec9f044-9b06-492e-8e16-6375b9165553">
+
 <img width="180" alt="CPULab4-2" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/1b26eee5-fb20-4f44-bc1a-1c53c4e05fd8">
             </li>
             <li>
