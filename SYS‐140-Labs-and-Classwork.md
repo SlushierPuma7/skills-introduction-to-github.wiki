@@ -66,12 +66,21 @@
         <ol>
             <li><img width="192" alt="CPULab1" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/d94affb5-1940-461b-93c5-6bffaff9e398">
             </li>
-            <li><img width="180" alt="CPULab3" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/d94affb5-1940-461b-93c5-6bffaff9e398"></li>
             <li>
-<img width="547" alt="CPULab4-1" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/d94affb5-1940-461b-93c5-6bffaff9e398"></li>
-<img width="180" alt="CPULab4-2" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/d94affb5-1940-461b-93c5-6bffaff9e398"></li>
+<img width="180" alt="CPULab3" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/cc77d3ef-5e83-4c60-845c-556be4551319">
+            <li>
+<img width="547" alt="CPULab4-1" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/cec9f044-9b06-492e-8e16-6375b9165553">
+<img width="180" alt="CPULab4-2" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/1b26eee5-fb20-4f44-bc1a-1c53c4e05fd8">
             </li>
-            <li></li>
+            <li>
+<img width="229" alt="CPULab7" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/914cf60d-1cd7-49b7-a181-5d6d1f64f979">
+            </li>
+            <li>
+<img width="229" alt="CPULab9" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/bd4c8b30-7cb6-4ebd-97cc-b981417143b2">
+            </li>
+            <li>
+<img width="184" alt="CPULab10" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/5588de37-d220-4e2d-b4d1-66e5ca3d3746">
+            </li>
             <li></li>
             <li></li>
             <li></li>
