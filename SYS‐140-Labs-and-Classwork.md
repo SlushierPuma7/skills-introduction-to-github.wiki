@@ -64,9 +64,13 @@
         </ol>
         <p><b>CPU Lab</b></p>
         <ol>
-            <li></li>
-            <li></li>
-            <li></li>
+            <li><img width="192" alt="CPULab1" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/d94affb5-1940-461b-93c5-6bffaff9e398">
+            </li>
+            <li><img width="180" alt="CPULab3" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/d94affb5-1940-461b-93c5-6bffaff9e398"></li>
+            <li>
+<img width="547" alt="CPULab4-1" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/d94affb5-1940-461b-93c5-6bffaff9e398"></li>
+<img width="180" alt="CPULab4-2" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/d94affb5-1940-461b-93c5-6bffaff9e398"></li>
+            </li>
             <li></li>
             <li></li>
             <li></li>
