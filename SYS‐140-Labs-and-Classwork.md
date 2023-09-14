@@ -83,8 +83,6 @@
 <img width="184" alt="CPULab10" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/5588de37-d220-4e2d-b4d1-66e5ca3d3746">
             </li>
             <li>The lab formulated the process that the CPU would transfer data in a way that we students could understand the process with hands-on experience with the software so we could get a better understanding. The simplified process of transferring data shows different processes of transferring data depending on the situation. Either adding data together to make it one or comparing data to see what's wrong. Flags are important for users because otherwise, some people wouldn't know there was an issue with their PC.</li>
-            <li></li>
-            <li></li>
         </ol>
     </body>
 </html>
