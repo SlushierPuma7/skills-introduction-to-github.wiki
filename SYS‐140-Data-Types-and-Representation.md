@@ -62,6 +62,8 @@
             <li>As you go up, the faster it gets. The computer is guessing what information is going to be used and moves information throughout L1, L2, and L3.</li>
             <li>Registers are high-speed storage space within the processor. It can temporarily hold data as instructions are decoded and executed.</li>
             <li>Operations are done at separate times. It runs so quickly that we believe that it is all happening at the same time, but in reality, it's spending very minimal milliseconds on each process.</li>
+            <li>Flags help us to understand the situation and track.</li>
+            <li></li>
         </ul>
         <p><b>Memory</b></p>
         <ul>
