@@ -62,7 +62,7 @@
             <li>There are currently more tablets in the world than there are servers, so for mass production's sake, Companies would choose the cheaper option, Celeron, which will allow for more tablets to be put into the market. If a $2,065 processor was put in a tablet, the tablet would be over 2500 dollars which not a lot of people can afford. So for the sake of the people and the company, it's better to use a cheaper inferior processor than to use an expensive processor meant for storing, sending, and receiving data.</li>
             <li>The Xeon had 24 cores as the Celeron only has 5 cores. The Xeon processor has 8 memory channels and the Celeron processor only has 2.</li>
         </ol>
-        <p><b>CPU Lab</b></p>
+        <h1>CPU Lab</h1>
         <ol>
             <li><img width="192" alt="CPULab1" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/d94affb5-1940-461b-93c5-6bffaff9e398">
             </li>
@@ -83,6 +83,21 @@
 <img width="184" alt="CPULab10" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/5588de37-d220-4e2d-b4d1-66e5ca3d3746">
             </li>
             <li>The lab formulated the process that the CPU would transfer data in a way that we students could understand the process with hands-on experience with the software so we could get a better understanding. The simplified process of transferring data shows different processes of transferring data depending on the situation. Either adding data together to make it one or comparing data to see what's wrong. Flags are important for users because otherwise, some people wouldn't know there was an issue with their PC.</li>
+        </ol>
+        <h1>Process Monitor Lab</h1>
+        <ol>
+<img width="486" alt="PM1" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/edb122cf-bcdf-44a5-98eb-4e21fbc98bc9">
+            <li>The Tid is highlighted in the screenshot as 5404</li>
+            <li>The start address is highlighted in the screenshot.</li>
+            <li>
+<img width="436 alt="PM2" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/7e5cf797-d5a4-4013-82ce-619ece6d7ce4"></li>
+            <li>The name of the Windows calculator program is win32calc.exe</li>
+            <li>It is located in explorer.exe and the path is C:\Windows\System32\win32calc.exe</li>
+            <li>I researched the Window accessory paint.</li>
+            <li>I believe the process that is launched is mspaint.exe</li>
+            <li>
+<img width="706" alt="PM3" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/001dce32-11af-412a-bce5-863e4055186e">
+            </li>
         </ol>
     </body>
 </html>
