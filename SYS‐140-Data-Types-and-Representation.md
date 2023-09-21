@@ -94,5 +94,19 @@
             <li>Free: Available memory to be used.</li>
             <li>Flash Memory: type of nonvolatile, solid-state memory that continues to hold data even when the computer is turned off.</li>
         </ul>
+        <p><b>Storage</b></p>
+        <ul>
+            <li>Hard drive's store more data than flash drives and move data quicker than tape drives</li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
     </body>
 </html>
