@@ -102,9 +102,16 @@
         <h1>Processes in Memory</h1>
         <ol>
             <li>2005-07-04 `18:30:32</li>
-            <li></li>
-            <li></li>
-            <li></li>
+<img width="855" alt="PM1" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/7631633c-b2e5-40a2-878b-3110796bf12a">
+            <li>There are 7 handles open for Firefox</li>
+            <li>The PID 3276</li>
+<img width="591" alt="PM2" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/5236c648-c9ac-4963-919f-d1124f476737">
+            <li>
+<img width="892" alt="PM3" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/d53c444f-056c-484d-a305-f70c8a8b5d9a">
+            </li>
+            <li>
+<img width="530" alt="PM4" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/124e81ef-b3ac-4c0f-ba46-cef77f48b217">
+            </li>
             <li></li>
             <li></li>
         </ol>
