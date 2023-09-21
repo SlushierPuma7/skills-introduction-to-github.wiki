@@ -112,8 +112,12 @@
             <li>
 <img width="530" alt="PM4" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/124e81ef-b3ac-4c0f-ba46-cef77f48b217">
             </li>
-            <li></li>
-            <li></li>
+            <li>
+<img width="1361" alt="PM1" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/30cd4831-a64a-45b9-9f39-9bf55f17486d">
+            </li>
+            <li>
+<img width="1214" alt="PM2" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/0e4565c7-74b0-44cc-9467-622dbd7dd5ec">
+            </li>
         </ol>
     </body>
 </html>
