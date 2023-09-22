@@ -96,17 +96,19 @@
         </ul>
         <p><b>Storage</b></p>
         <ul>
-            <li>Hard drive's store more data than flash drives and move data quicker than tape drives</li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
+            <li>Hard drives store more data than flash drives and move data quicker than tape drives.</li>
+            <li>Hard drives can be placed in external enclosures and connected using a variety of ports.</li>
+            <li>Old SSDs use DRAM and newer SSDs use nonvolatile flash memory.</li>
+            <li>Write Amplification: the minimum amount of memory storage space affected by a write request.</li>
+            <li>Wear leveling: a technique used to erase and write data using all of the memory blocks instead of the same memory block repeatedly.</li>
+            <li>NAND Flask Memory: retains data even when the device is powered off</li>
+            <li>SLCs store 1 bit in every block and are superior to MLCs, but more expensive. MLCs store more than 1 bit per block and are slower than SLCs.</li>
+            <li>Two major hard drive interfaces: integrated drive electronics(IDE) or enhanced IDE(EIDE) and Small computer system interface(SCSI).</li>
+            <li>Parallel ATA(or IDE)(PATA) can only support two devices. Serial ATA(SATA): point-to-point bus that only supports a single connection back to a controller.</li>
+            <li>Cluster: the smallest amount of space reserved for one file and is made up of a specific number of sectors.</li>
+            <li>Cylinder: On a stack of hard drive platters, the same numeric concentric tracks of all platters.</li>
+            <li>Sector: the smallest amount of storage space on a disk or platter, holding 512 bytes of data.</li>
+            <li>Drive Array: the use of two or more hard drives configured for speed, redundancy, or both.</li>
         </ul>
     </body>
 </html>
