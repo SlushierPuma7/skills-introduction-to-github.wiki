@@ -119,5 +119,27 @@
 <img width="1214" alt="PM2" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/0e4565c7-74b0-44cc-9467-622dbd7dd5ec">
             </li>
         </ol>
+        <h1>Drives and Partitions Lab</h1>
+        <ol>
+<img alt="DP2" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/e377703f-8819-4002-bf18-e0d12f9b1323">
+            <li>There's only one disk when CD-ROM 0 is not, Disk 0 which has 60 GB.</li>
+<img alt="DP1" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/7c21a4c0-ec3e-45fd-88f4-7bd1cd278cc8">
+            <li>There are 2 Partitions for Disk 0, (C:) which has 59.46 GB, and System Reserved which has 549 MB.</li>
+            <li> There is only one "drive letter," C, and it has a simple layout with basic type.</li>
+            <li> The file system being used is NTFS</li>
+            <li>
+<img alt="DP3" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/047c3a49-3d96-49e4-8707-1827ff3c772e">
+            </li>
+            <li>
+<img alt="DP4" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/2d0b75e0-5617-4803-b788-951e9c513ddc">
+            </li>
+            <li>As seen in the above snip, the C drive is assigned to Volume 2.</li>
+            <li>
+<img alt="DP5" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/ec9d9c34-7bd2-4160-922d-ad7666c90bcc">
+            </li>
+<img alt="DP6" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/94dde44c-58fb-4f51-a92b-41ddbfd42e90">
+            <li>The Allocation Unit Size is 4096 and the supported Allocation Unit Sizes are NTFS, FAT, FAT32, REFS.</li>
+            <li>The three stages run by the command, chkdsk, were Examining basic file system structure(1), Examining file name linkage(2), and Examining security descriptors(3).</li>
+        </ol>
     </body>
 </html>
