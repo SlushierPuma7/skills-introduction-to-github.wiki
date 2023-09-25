@@ -141,5 +141,12 @@
             <li>The Allocation Unit Size is 4096 and the supported Allocation Unit Sizes are NTFS, FAT, FAT32, REFS.</li>
             <li>The three stages run by the command, chkdsk, were Examining basic file system structure(1), Examining file name linkage(2), and Examining security descriptors(3).</li>
         </ol>
+        <p><b>Drives and Partitions Lab Notes</b></p>
+        <ul>
+            <li>File System: a method/data structure that controls how data is stored and retrieved.</li>
+            <li>Physical Disk: A disk stored in the computer that holds data on the computer</li>
+            <li>Volume: Subsections of a physical disk that separates specific data or is used for data management.</li>
+            <li>Partition: division of a storage system into multiple sections.</li>
+        </ul>
     </body>
 </html>
