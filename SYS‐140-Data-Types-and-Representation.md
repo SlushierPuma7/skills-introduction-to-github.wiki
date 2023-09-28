@@ -110,5 +110,11 @@
             <li>Sector: the smallest amount of storage space on a disk or platter, holding 512 bytes of data.</li>
             <li>Drive Array: the use of two or more hard drives configured for speed, redundancy, or both.</li>
         </ul>
+        <p><b>Secondary Storage</b></p>
+        <ul>
+            <li>Hard drive Interface: IDE(basically gone), SATA(Popular), M2(New) (SCSI(Servers)</li>
+            <li>Hard drive Internals: Lots of internal parts, Magnetic head reads disk, Each part in the ring it a tract and every section within it is a sector. Problem is that it requires time because the disk is moving and the head is moving.</li>
+            <li>Limitations: Speed and space is limited. Solution is to use more disks.</li>
+        </ul>
     </body>
 </html>
