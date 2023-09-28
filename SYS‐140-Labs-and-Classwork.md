@@ -148,5 +148,41 @@
             <li>Volume: Subsections of a physical disk that separates specific data or is used for data management.</li>
             <li>Partition: division of a storage system into multiple sections.</li>
         </ul>
+        <h1>Backup Lab</h1>
+        <ol>
+            <li>
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/39c24b31-ce94-4ef7-8b8b-f45acc9bbba7">
+            </li>
+            <li>
+<img alt="BL1" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/5f476898-ad21-4b48-95c9-fbf97f73f1c3">
+<img alt="DL2" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/f0fbfb56-d4fe-4b2a-9d3e-6ba0bf3b8796">
+            </li>
+            <li>
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/33782d48-e12b-442c-82e9-efd0fe597811">
+            </li>
+            <li>The disk was inaccessible when offline, so there was no way to access the folder. When the disk was powered back on, the disk was visible as well as the folder, just as it once was.</li>
+            <li>The total disk size for the mirrored volumes is 1.16 GB. The maximum available space in the disk is 1.14 GB. The reason that the disk size stayed the same as on one of the original disks is that the data on one of the disks is copied and pasted into the other disk like you are looking in a mirror.</li>
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/cf3fc3e1-5389-4163-8bff-6cdfad42031a">
+            <li>
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/63d0ac20-671a-41af-9e65-37a5ca9db587">
+            </li>
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/49ce29bb-9c37-4e70-a7a3-94723b2d86b6">
+            <li>The file and disk are still visible because the two disks were mirroring, copying, each other, so the same data was in both disks. Because of that, removing one disk from the mirror didn't affect the other disk because the file was already in it due to the mirroring.</li>
+            <li>
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/c2c0cca8-1529-416d-9ff7-42d2caa1214e">
+            </li>
+            <li>You should wait for the progress bar to finish so that the snapshots get every piece of data that's within the VM at the time of the snapshot, so you should wait otherwise you won't have everything saved from the beginning to that point, you're adding more than necessary.</li>
+            <li>
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/5ce08870-75c1-4c47-9e5f-c59a49808658">
+            </li>
+            <li>
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/3b02f61d-5e1b-4c51-bd78-93063e07d4a0">
+            </li>
+            <li>
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/400b358a-a716-4b8e-a27b-d62afd0e7747">
+            </li>
+            <li>My picture was not there because the picture was saved after the Mid snapshot point.</li>
+            <li>The disks that were created are no longer there because the starter snapshot was taken before any of the disks were created, so it's understandable that they are no more.</li>
+        </ol>
     </body>
 </html>
