@@ -116,5 +116,17 @@
             <li>Hard drive Internals: Lots of internal parts, Magnetic head reads disk, Each part in the ring it a tract and every section within it is a sector. Problem is that it requires time because the disk is moving and the head is moving.</li>
             <li>Limitations: Speed and space is limited. Solution is to use more disks.</li>
         </ul>
+        <p><b>Computer Design and Troubleshooting</b></p>
+        <ul>
+            <li>CAD and Cam design workstations tend to include powerful multi core processors, Maximum system RAM, High-end video cards with maximum video RAM and graphics processing unit(GPU), Large display or dual display, Large capacity hard drives and an SSD, Possible peripherals include digital tablets, scanners, plotters, and 3d printers, and Quality mouse or input device.</li>
+            <li>Gaming PCs tend to include Powerful multi-core processors, High-end video cards with maximum video RAM and specialized GPU, High-definition sound card and speakers, High-end system cooling, Large amount of RAM, Large display or dual displays, Quality mouse, and possible gaming console.</li>
+            <li>An audio or video workstation would include specialized video card with maximum video RAM and GPU, Specialized audio card and speakers, very fast and large capacity hard drive, Dual monitors, powerful multi-core processors, Large amount of system RAM, Quality Mouse, Possible digital tablet or scanner.</li>
+            <li>A virtualization workstation is a workstation that uses either uses at least one operating system in its VM or uses hardware and software for VMs. They could include Maximum CPU Cores, Maximum RAM, Multiple, fast, large capacity hard drives, possible SSDs, and possible network-attached storage for increased storage space that can be shared with other devices.</li>
+            <li>A thin client workstation tends to be devices like desktops or laptop that has displays that are cheap.</li>
+            <li>A thick client computer tends to be the more common desktops and laptops that are more pricey.</li>
+            <li>The boot process for troubleshooting includes checking to see if the power supply sends a power good signal, The CPU looks in BIOS for software, The CPU executes POST from BIOS, system resources are retrieved from nonvolatile RAM and assigned to ports, devices, and adapters, video is initialized and cursor appears, POST continues to check hardware and error messages and/or codes can now appear on the display, Based on the boot order configuration in system setup, the system checks for an operating system from the specific devices, and From the first device found that contains an operating system, the operating system loads.</li>
+            <li>Test the theory to determine cause, Establish a plan of action and implement the solution, verify full system functionality and implement preventive measures, and Document findings, Actions, and Outcomes and provide feedback.</li>
+<img width="645" alt="Screenshot 2023-09-30 at 7 12 42 PM" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/e50fe5cb-f23f-4934-8589-4d5b24a7867c">
+        </ul>
     </body>
 </html>
