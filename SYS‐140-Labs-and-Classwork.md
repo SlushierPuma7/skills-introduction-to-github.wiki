@@ -208,6 +208,9 @@
 <img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/206e905d-929a-4c7c-9a4e-7b36b153f3b1">
              <li>VMMap is a process that breaks down the process's made by virtual memory types as well as the amount of physical memory assigned to an operating system and provides a graphical representation.</li>
         </ol>
-
+        <h1>System Administration Tools Journal</h1>
+        <ul>
+            <li>The command PSInfo provided information about the VM currently in process, but if the command was run on the actual desktop, information about the computer would be displayed. The command PsList provides a a list of all the commands that can be run. Running a command with /? after it will give a detailed explanation of the ways the command could be used like how the data that was gathered in the command was made into a text file and was sent to a directory of our choice.</li>
+        </ul>
     </body>
 </html>
