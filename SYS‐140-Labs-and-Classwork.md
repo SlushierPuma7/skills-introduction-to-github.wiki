@@ -208,5 +208,6 @@
 <img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/206e905d-929a-4c7c-9a4e-7b36b153f3b1">
              <li>VMMap is a process that breaks down the process's made by virtual memory types as well as the amount of physical memory assigned to an operating system and provides a graphical representation.</li>
         </ol>
+
     </body>
 </html>
