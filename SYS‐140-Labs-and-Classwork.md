@@ -192,5 +192,21 @@
             <li>Comparing a hard drive to an SSD, it is easy to say that the hard drive will almost always be bigger than the SSD, though that can be attributed to the storage space. Yet, both Hard Drive and SSD run on the Raid hard drive interface.</li>
             <li>The major difference between the two, SANs and NASs, is the kind of data that they hold. NAS is more specialized for unstructured data, like videos, audio, websites, text files, and other Microsoft Office documents. Sans focus more on block Storage, storing stuff in volumes that act as individual hard drives.</li>
         </ol>
+        <h1>System Administration Tools</h1>
+        <ol>
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/5e9edcbf-fe04-4c3a-94e0-108c6f85dfbd">
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/291766a8-7c4b-48b6-bb6d-498658cd13ea">
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/38c8289c-e119-4fb9-bd4f-7bdb7c97d28d">
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/bd7a11e1-d73c-4d68-b9cc-8e55c507b288">
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/e5130c1a-2097-4642-a1c5-f17b3a439642">
+            <li>Tool 1: psping.</li>
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/2da667af-1f68-489c-b2cb-2e21eae3e70d">
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/6cb77f73-20f4-42be-a8b6-9455642aaf41">
+            <li>You can run tests on bandwidth and latency for a server as well as print histograms of a server you pinged to gather data from it.</li>
+            <li>Tool 2:VMMap</li>
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/0da77060-a945-478d-80a9-33ed88eb56d4">
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/206e905d-929a-4c7c-9a4e-7b36b153f3b1">
+             <li>VMMap is a process that breaks down the process's made by virtual memory types as well as the amount of physical memory assigned to an operating system and provides a graphical representation.</li>
+        </ol>
     </body>
 </html>
