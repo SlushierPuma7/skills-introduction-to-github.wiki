@@ -128,5 +128,16 @@
             <li>Test the theory to determine cause, Establish a plan of action and implement the solution, verify full system functionality and implement preventive measures, and Document findings, Actions, and Outcomes and provide feedback.</li>
 <img width="645" alt="Screenshot 2023-09-30 at 7 12 42 PM" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/e50fe5cb-f23f-4934-8589-4d5b24a7867c">
         </ul>
+        <p><b>System Utilities</b></p>
+        <ul>
+            <li>We need system Utilities to maintain the computer because a lot of tasks are running simultaneously. </li>
+            <li>We need tools to do and find out stuff and if you combine tools with automation, it becomes quite pwoerful.</li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
     </body>
 </html>
