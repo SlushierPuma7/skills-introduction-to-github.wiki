@@ -194,23 +194,44 @@
         </ol>
         <h1>System Administration Tools</h1>
         <ol>
-<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/5e9edcbf-fe04-4c3a-94e0-108c6f85dfbd">
-<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/291766a8-7c4b-48b6-bb6d-498658cd13ea">
-<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/38c8289c-e119-4fb9-bd4f-7bdb7c97d28d">
-<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/bd7a11e1-d73c-4d68-b9cc-8e55c507b288">
-<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/e5130c1a-2097-4642-a1c5-f17b3a439642">
+<li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/5e9edcbf-fe04-4c3a-94e0-108c6f85dfbd"></li>
+<li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/291766a8-7c4b-48b6-bb6d-498658cd13ea"></li>
+<li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/38c8289c-e119-4fb9-bd4f-7bdb7c97d28d"></li>
+<li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/bd7a11e1-d73c-4d68-b9cc-8e55c507b288"></li>
+<li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/e5130c1a-2097-4642-a1c5-f17b3a439642"></li>
             <li>Tool 1: psping.</li>
-<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/2da667af-1f68-489c-b2cb-2e21eae3e70d">
-<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/6cb77f73-20f4-42be-a8b6-9455642aaf41">
+<li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/2da667af-1f68-489c-b2cb-2e21eae3e70d"></li>
+<li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/6cb77f73-20f4-42be-a8b6-9455642aaf41"></li>
             <li>You can run tests on bandwidth and latency for a server as well as print histograms of a server you pinged to gather data from it.</li>
             <li>Tool 2:VMMap</li>
-<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/0da77060-a945-478d-80a9-33ed88eb56d4">
-<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/206e905d-929a-4c7c-9a4e-7b36b153f3b1">
+<li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/0da77060-a945-478d-80a9-33ed88eb56d4"></li>
+<li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/206e905d-929a-4c7c-9a4e-7b36b153f3b1"></li>
              <li>VMMap is a process that breaks down the process's made by virtual memory types as well as the amount of physical memory assigned to an operating system and provides a graphical representation.</li>
         </ol>
         <h1>System Administration Tools Journal</h1>
         <ul>
             <li>The command PSInfo provided information about the VM currently in process, but if the command was run on the actual desktop, information about the computer would be displayed. The command PsList provides a a list of all the commands that can be run. Running a command with /? after it will give a detailed explanation of the ways the command could be used like how the data that was gathered in the command was made into a text file and was sent to a directory of our choice. The next command used in the lab is DU which is a Disk Utility Program used for analyzing Disks on a computer. For example, the different disks in the folder we downloaded in class had tons of different disk files that allowed us to run different commands to explore the computer a bit more. After that came the hex2dec program. This program allowed us to convert hexadecimal into decimal and vice-verse-a. To translate from hex to dec, we had to place 0x before the hexadecimal to translate it to Decimal. Next up are the two commands I tested on my own, psping and VSMap. Psping allowed me to run tests on bandwidth and latency as well as print a histogram of a server you pinged to gather data from it granted that you need the DNS server IP address. VMMap loads a graphical representation of virtual memory types and the amount of physical memory assigned to an operating system by breaking it down to an easier to read format.</li>
         </ul>
+        <h1>System Admin Lab</h1>
+        <ol>
+<li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/2c13780e-a17f-4231-8705-5e1730c2e096"></li>
+<li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/19007560-d939-4eee-b903-43046749553d"></li>
+<li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/40d92170-cb6f-4213-bbad-f88e2b94b96a"></li>
+<li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/9b3ebb75-5efb-4fd9-a006-edb1ab767a7d"></li>
+<li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/41cdbc5e-0546-4989-a033-320ad96b3b96"></li>
+<li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/a0760b5b-cbd0-47bf-990b-685d0fe03e93"></li>
+<li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/eae066f4-3c3c-4fbf-8d5a-39c4caacd732"></li>
+            <li>The custom view I created was Security Errors to evaluate if there were any issues within the computer's security, which there weren't any issues thankfully.</li>
+<li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/6e8b982f-0700-413f-b680-ba9b2dfe53d8"></li>
+        </ol>
+        <h1>System Admin Lab Journal</h1>
+        <ol>
+            <li>Someone that might have phished you and installed malicious software that installed a backdoor that allowed the malicious individual to access task scheduler and schedule tasks that prove harmful to the user or schedule other malicious software to run at a specific time.</li>
+            <li>The event user may be used to find errors in security by selecting the security button and then selecting security. Finding the security information as well would prove to be valuable in its own right as well.</li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ol>
     </body>
 </html>
