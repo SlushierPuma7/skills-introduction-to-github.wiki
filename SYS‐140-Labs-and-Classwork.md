@@ -228,10 +228,7 @@
         <ol>
             <li>Someone that might have phished you and installed malicious software that installed a backdoor that allowed the malicious individual to access task scheduler and schedule tasks that prove harmful to the user or schedule other malicious software to run at a specific time.</li>
             <li>The event user may be used to find errors in security by selecting the security button and then selecting security. Finding the security information as well would prove to be valuable in its own right as well.</li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
+            <li>In this lab, we learned the ways to use task scheduler as well as learned the dangers of it, through our own understanding.The lab also showed the useful applications that event viewer has. Event Viewer allows us to create customs views that allows us to view system information, errors, critical events, warnings, and verbose. Those specific events can also be specified to particular parts of the computer like security. The vast ways that this can be used can help find the issues of the system as well as help with investigating security events.</li>
         </ol>
     </body>
 </html>
