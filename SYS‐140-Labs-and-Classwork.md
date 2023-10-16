@@ -245,5 +245,16 @@
         <ul>
             <li>In this lab, we started by using the device manager to look at the different ports and what application was using that specific port. Then, we looked at the Interrupt Request and were able to view all the requests, but in particular, we searched for Standard PS/2 Keyboard. An Interrupt request is a request to momentarily stop a computer's processor's operation. We next learned how to use Perfmon and how we are able to look at a graphical representation in the performance monitor and change what data was showing up. Finally, we learned that we can get a report of the system performance by right-clicking on User Define, selecting new, and then selecting Data Collector Set. This gave us a detailed report on the System Performance as well as an HTML file of it to be sent to others.</li>
         </ul>
+        <h1>I/O Lab #2</h1>
+        <ol>
+<imh alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/1f74235e-a858-4a5a-83b8-9ba743327478">
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/6d4664b9-4a35-4343-9188-204b1b3aa138">
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/966c9e33-f479-47cc-9e53-d57111f180d2">
+        </ol>
+        <h1>Configure Nano Lab</h1>
+        <ol>
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/efce97d9-3f34-4192-b0bb-b9bd33862624">
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/deb8502f-7684-4e56-af65-ae1351692e89">
+        </ol>
     </body>
 </html>
