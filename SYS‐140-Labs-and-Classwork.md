@@ -251,6 +251,14 @@
 <img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/6d4664b9-4a35-4343-9188-204b1b3aa138">
 <img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/966c9e33-f479-47cc-9e53-d57111f180d2">
         </ol>
+        <h1>I/O lab #2 Journal</h1>
+        <ul>
+            <li>iotop: This command can be used to troubleshoot performances on a server. This command helps alalyze whether a system is struggling with disk throughput.</li>
+            <li>iostat: This command can be used to monitor system inputs and outputs by observing the time they are active to the average transfer rate of the device. This command could be used to determine idle time and time spent doing operations.</li>
+            <li>ioping: This command can be used to test/ monitor the latency of the disk in real time and is important because it can impact I/O performance.</li>
+            <li>sysbench: This command can be run to test latency and RAM. Ram also has it's limitations, so its important to analyze if it's approaching its limits.</li>
+            <li>Something I would like to know: Can these be looked at to see if someone breached your computer?</li>
+        </ul>
         <h1>Configure Nano Lab</h1>
         <ol>
 <img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/efce97d9-3f34-4192-b0bb-b9bd33862624">
