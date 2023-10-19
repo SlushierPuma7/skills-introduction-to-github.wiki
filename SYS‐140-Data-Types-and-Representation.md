@@ -131,13 +131,14 @@
         <p><b>System Utilities</b></p>
         <ul>
             <li>We need system Utilities to maintain the computer because a lot of tasks are running simultaneously. </li>
-            <li>We need tools to do and find out stuff and if you combine tools with automation, it becomes quite pwoerful.</li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
+            <li>We need tools to do and find out stuff and if you combine tools with automation, it becomes quite powerful.</li>
+        </ul>
+        <p><b>Network</b></p>
+        <ul>
+            <li> Champlain College uses both a MAN and WAN Network connection. The MAN is being said because multiple building connect to the same Wi-Fi on a college campus, and each building has its own LAN which makes up a MAN. There is also a Champlain Wi-fi connection at the Leahy center which would make it a WAN because it is a connection over a wide geographical area.</li>
+            <li>The OSI model is better at describing a network because it is more generic and is a step by step process that is easier to follow and understand. The OSI is a more comprehensive network framework. It also is easier to find difficulties within because you would only have to look at the specific layer that there was an issue. The TCP/IP protocol is useful for addressing specific communication problems. It is mostly about end-to-end data communication focusing on the "specifics on how data should be transmitted, addressed packetized, routed, and ultimately received." (https://www.itbriefcase.net/tcpip-vs-osi-which-is-the-better-network-communication-model)</li>
+            <li>The good thing about the Class A network id would be the amount of devices and computers that would be capable of being on the network. A class A network Id can have 16,777,214 host addresses meaning that is the number of devices that can be connected as every device has a host address. The only thing I see that could be a disadvantage would be that a Class A network is meant for massive corporations and Champlain is a smaller College that doesn't have need for the huge amount of host names and unique ip addresses that come with it.</li>
+            <li>If there is an issue with connectivity, you can use the ping command to test to see of there is communication between the host computer and the server. You can also test by pinging another server to determine where the issue lies. Another thing that you could is that you could use the command tracert to display the path of a packet and it could be used to determine where the issue went wrong. Following the OSI model to determine which layer there is an issue would also be smart. As you are going through with the methods above. You can start checking off levels where there isn't an issue. If there is a DNS problem, where the site can't be reached by name, but by IP address, you can use the command nslookup (www.###.###) to determine the ip address.</li>
         </ul>
     </body>
 </html>
