@@ -264,5 +264,16 @@
 <img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/efce97d9-3f34-4192-b0bb-b9bd33862624">
 <img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/deb8502f-7684-4e56-af65-ae1351692e89">
         </ol>
+        <h1>Linux Logs Lab</h1>
+        <ol>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/e73e100a-e898-4c0a-8de1-0d0614f0bd31"></li>
+            <li> The ip address is 127.0.0.1</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/79c0894d-8d45-4fe3-8517-5087effdca28"></li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/501e4084-cd28-45cc-90b7-d7c66862e335"></li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/b181075e-9bde-4c92-b768-8c0aa216d242"></li>
+            <li><img alt="image"https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/28356cb3-f601-4354-919c-5a22c5bb4c00"></li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/dbe5465b-7254-48eb-be2d-7fef2083bf7d"></li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/e113298a-b3b6-4401-aac7-07faa0fed734"></li>
+        </ol>
     </body>
 </html>
