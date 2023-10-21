@@ -278,10 +278,10 @@
         <h1>Linux Logs Lab Journal</h1>
         <ul>
             <li>Bash is a command language interpreter that will read the data in a standard input or file. We used a textfile and put just some basic words inside to start and it pasted the exact contents of the file and paste it in the command prompt. The most utilization comes out of the command when you input commands into the text file. Instead of printing out the text that was inside the file, it runs all the commands in the text file. The main use of bash is for automating software development. Such as code compilation, software testing, change management, and debugging source code.</li>
-            <li>Curl is used to transfer data from or to a server.</li>
-            <li></li>
-            <li></li>
-            <li></li>
+            <li>Curl is used to transfer data from or to a server. We used this command in the lab to read the data that was on our website. The command contacted the server that the data was on and retrieved the data that was on the server and pasted it in the command prompt for us to read the contents of the website. Another use of curl is for troubleshooting connection issues.</li>
+            <li>The apache2 files were stored in the /var/log/apache2 directory. The logs are primarily text files. Those text files include information about all the requests processed by the Apache server. Most of the information included in the text files include date of request, requested resource, respond code, time it took to respond, and the ip address of the requester.</li>
+            <li>Since bash is a command that will read data in a file and the data in apache2 is stored in plain text files, we can use bash to look at the text within the plain text file. The text file that is printed into the command prompt will more than likely include all the information within the plain text file. The bash script will also help quickly summarize the access logs and determine if anything malicious has occurred.</li>
+            <li>One of the apache analysis tools is Loggly. This tool offers effective monitoring, management, and analysis of apache logs. The tool can create a more visually appealing format including graphical representations of data and the advanced search and filter in Loggly helps to find and analyze data as well as simplify and accelerate the troubleshooting process. Another commonly used apache analysis tool is SolarWinds Security Event Manager. This tool is usually for log management. The tool can store a large amount of data and can allow for quick easy access to a large amount of logs using advanced search features, log filtering, customizable alerts, and more.</li>
         </ul>
     </body>
 </html>
