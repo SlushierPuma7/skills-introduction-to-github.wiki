@@ -275,5 +275,13 @@
             <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/dbe5465b-7254-48eb-be2d-7fef2083bf7d"></li>
             <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/e113298a-b3b6-4401-aac7-07faa0fed734"></li>
         </ol>
+        <h1>Linux Logs Lab Journal</h1>
+        <ul>
+            <li>Bash is a command language interpreter that will read the data in a standard input or file. We used a textfile and put just some basic words inside to start and it pasted the exact contents of the file and paste it in the command prompt. The most utilization comes out of the command when you input commands into the text file. Instead of printing out the text that was inside the file, it runs all the commands in the text file. The main use of bash is for automating software development. Such as code compilation, software testing, change management, and debugging source code.</li>
+            <li>Curl is used to transfer data from or to a server.</li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
     </body>
 </html>
