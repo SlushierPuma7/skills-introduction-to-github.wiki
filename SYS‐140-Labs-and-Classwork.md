@@ -292,14 +292,29 @@
             <li>The number of stops it took to get to the uvm server was 9 and it took 16 stops to get to uni.kiev.ua.</li>
             <li>Deliverable-3:</li>
             <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/8bfb507e-8be0-4fae-ac29-8c96534d51a9"></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-v
+            <li>Deliverable-4:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/4b49335f-f9fc-4f21-a782-3191e22fc888"></li>
+            <li>Deliverable-5:</li>
+            <li>The computer name does match my output.</li>
+            <li>The full name of the computer is DESKTOP-RDOKFAR.</li>
+            <li>Deliverable-6:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/bd82adbd-cc8b-465b-ad80-6b790d7324a5"></li>
+            <li>Deliverable-7:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/975d2359-97c2-4265-9061-19132ac3c443"></li>
+            <li>Deliverable-8:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/168578b7-45ad-45a7-a4b3-f13317177e83"></li>
+            <li>Deliverable-9:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/1e233c6e-beaa-48cc-9e04-0b8cb1d15916"></li>
+            <li>Deliverable-10:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/cdff0760-09e2-457a-a4bd-6144d226f72b"></li>
+            <li>Deliverable-11:</li>
+            <li>I can identify the connection to my Ubuntu VM.</li>
+            <li>The application that has established the connection is chrome.exe</li>
+            <li>The state of the connection is established.</li>
+            <li>Deliverable-12:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/88f2c0a1-fa7c-4c4a-bd24-94606ac08d8f"></li>
+            <li>Deliverable-13:</li>
+            <li>There was 0 packets loss and the approximate round trip is 0 ms.</li>
         </ul>
     </body>
 </html>
