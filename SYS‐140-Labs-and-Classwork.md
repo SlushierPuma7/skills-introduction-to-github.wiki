@@ -283,5 +283,23 @@
             <li>Since bash is a command that will read data in a file and the data in apache2 is stored in plain text files, we can use bash to look at the text within the plain text file. The text file that is printed into the command prompt will more than likely include all the information within the plain text file. The bash script will also help quickly summarize the access logs and determine if anything malicious has occurred.</li>
             <li>One of the apache analysis tools is Loggly. This tool offers effective monitoring, management, and analysis of apache logs. The tool can create a more visually appealing format including graphical representations of data and the advanced search and filter in Loggly helps to find and analyze data as well as simplify and accelerate the troubleshooting process. Another commonly used apache analysis tool is SolarWinds Security Event Manager. This tool is usually for log management. The tool can store a large amount of data and can allow for quick easy access to a large amount of logs using advanced search features, log filtering, customizable alerts, and more.</li>
         </ul>
+        <h1>Networking Lab #1</h1>
+        <ul>
+            <li>Deliverable-1:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/7dac7c84-3120-418b-b619-6fb6b967a36d"></li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/720fc5f5-c500-4139-9894-e352f8bc26e3"></li>
+            <li>Deliverable-2:</li>
+            <li>The number of stops it took to get to the uvm server was 9 and it took 16 stops to get to uni.kiev.ua.</li>
+            <li>Deliverable-3:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/8bfb507e-8be0-4fae-ac29-8c96534d51a9"></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+v
+        </ul>
     </body>
 </html>
