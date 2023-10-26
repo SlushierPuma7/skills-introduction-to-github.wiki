@@ -320,14 +320,13 @@
         <ul>
             <li>IPv4: Allows for 4 billion unique IP addresses, isn't to applicable today as there are more than 4 billion people in the world currently and there isn't enough IP addresses to address all of them, especially since there are multiple devices inn households.</li>
             <li>IPv6: Allows for 340 Trillion, Trillion, Trillion IP Addresses (430 with 12 zeros). This means every person currently in the world could have billions of devices with unique IP Addresses.</li>
-            <li>Ping:</li>
-            <li>nslookup:</li>
-            <li>tracert:</li>
-            <li>getmac:</li>
-            <li>hostname:</li>
-            <li>netstat:</li>
-            <li>ipconfig /all:</li>
-            <li></li>
+            <li>Ping: uses the IMP protocol's mandatory ECHO_REQUEST to send packets to network hosts. Allowed us to determine the IP address of Champlain's website. showed the number of packets sent and received as well as the approximate response time.</li>
+            <li>nslookup: a program used to retrieve Internet Domain name servers. Showed the address of both the sender and reciever.</li>
+            <li>tracert: used to trace the network route taken to get to the address. We used this command to trace the network route to get to UVM and University of Kyiv.</li>
+            <li>getmac: The Mac address is considered the "permanent or hardware address and this command is used to retrieve that address. In the lab, we used this command to retrieve the MAC address of the Virtual Machine.</li>
+            <li>hostname: used to see who the current host is. In the lab, we used this command to find who the name of the device we were on (The VM).</li>
+            <li>netstat: used to display the contents of carious network-related data structures. We used this command in the lab to display TCP connections and statistics, as well as some basic network interface statistics.</li>
+            <li>ipconfig /all: display all TCP/IP network configuration values, refreshes Dynamic Host Configuration Protocol(DHCP) and Domain Name System(DNS) settings. We used this command to retrieve the data about the windows IP configuration and Ethernet adapter ethernet0.</li>
         </ul>
     </body>
 </html>
