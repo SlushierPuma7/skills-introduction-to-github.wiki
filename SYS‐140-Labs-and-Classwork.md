@@ -316,5 +316,18 @@
             <li>Deliverable-13:</li>
             <li>There was 0 packets loss and the approximate round trip is 0 ms.</li>
         </ul>
+        <h1>Networking Lab #1 Journal</h1>
+        <ul>
+            <li>IPv4: Allows for 4 billion unique IP addresses, isn't to applicable today as there are more than 4 billion people in the world currently and there isn't enough IP addresses to address all of them, especially since there are multiple devices inn households.</li>
+            <li>IPv6: Allows for 340 Trillion, Trillion, Trillion IP Addresses (430 with 12 zeros). This means every person currently in the world could have billions of devices with unique IP Addresses.</li>
+            <li>Ping:</li>
+            <li>nslookup:</li>
+            <li>tracert:</li>
+            <li>getmac:</li>
+            <li>hostname:</li>
+            <li>netstat:</li>
+            <li>ipconfig /all:</li>
+            <li></li>
+        </ul>
     </body>
 </html>
