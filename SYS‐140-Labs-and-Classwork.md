@@ -328,5 +328,15 @@
             <li>netstat: used to display the contents of carious network-related data structures. We used this command in the lab to display TCP connections and statistics, as well as some basic network interface statistics.</li>
             <li>ipconfig /all: display all TCP/IP network configuration values, refreshes Dynamic Host Configuration Protocol(DHCP) and Domain Name System(DNS) settings. We used this command to retrieve the data about the windows IP configuration and Ethernet adapter ethernet0.</li>
         </ul>
+        <h1>Networking lab #2</h1>
+        <ul>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/908f4c38-7cdf-4049-87fe-0be7e419a5da"></li>
+            <li>It seems like VLC is using TCP protocols to stream.</li>
+            <li>VLC is using local ports 50019, 50020, and 50021 and remote ports 50020, 50019, and 443.</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/61fb5b7f-9b27-4207-96b0-06e8c64db31b"></li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/370532ef-06d9-4e94-b2f7-9f20d265343b"></li>
+            <li>Both sites rely more on TCP protocols rather than UDP.</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/b44cdd84-b3a8-491b-8374-8f99bfeff743"></li>
+        </ul>
     </body>
 </html>
