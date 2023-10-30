@@ -338,5 +338,17 @@
             <li>Both sites rely more on TCP protocols rather than UDP.</li>
             <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/b44cdd84-b3a8-491b-8374-8f99bfeff743"></li>
         </ul>
+        <h1>Scripting Lab #1</h1>
+        <ol>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/1abb7b72-0b93-44f9-8f18-e435f80b9058"></li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/508fd961-bf49-4090-bb8c-babc8c5b0445"></li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/099b06a5-f01a-4cee-825c-daf40dac37a7"></li>
+            <li>
+<img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/7e440c89-8818-4690-b0d7-20f57bff57ea"></li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/27f0ee6d-df4f-4e1d-bc02-2c9891126b40"></li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/5d43ba85-b742-497a-82b5-ee8229865dd6"></li>
+            <li>The error message is: (403) Forbidden.</li>
+            <li> Websites prevent scraping to stop users from accessing or viewing certain information. Competitive businesses could access all the HTML code and database storage as well as recreate any form of AI that is operating the website.</li>
+        </ol>
     </body>
 </html>
