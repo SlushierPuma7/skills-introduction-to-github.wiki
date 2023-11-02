@@ -353,12 +353,23 @@
         <h1>Scripting Lab Journal</h1>
         <ul>
             <li>Cmdlets: Used by PowerShell, these type of commands consist of verb-noun naming standard that allows for an easier to read and understand coding.</li>
-            <li>Get-Command: If you ever wanted to see all the commands that are available to you on that computer, this command will output all the available commands. There are even filters that can be added. For example Get-Command *file* will provide you with a list of all commands with the word "file" in them.</li>
-            <li>test-path: This command is useful for determining if a file exists in a certain directory. Putting in the full path to the file if it's in another directory will allow you to see if the file exists. Otherwise you can just input ./(file_name) and you'll be able to see if it exists. Both ways will output either "true" or "False" depending if it exists or not.</li>
+            <li>Get-Command: If you ever want to see all the commands that are available to you on that computer, this command will output all the available commands. There are even filters that can be added. For example, Get-Command *file* will provide you with a list of all commands with the word "file" in them.</li>
+            <li>test-path: This command is useful for determining if a file exists in a certain directory. Putting in the full path to the file if it's in another directory will allow you to see if the file exists. Otherwise, you can just input ./(file_name) and you'll be able to see if it exists. Both ways will output either "true" or "False" depending if it exists or not.</li>
             <li>Scraping: Scraping is a type of script that can be run to retrieve all the data of a website and output that data in a readable format. Commonly, a few commands are put into a note pad and the commands can be run by a variety of commands, like "nano."</li>
             <li><img width="686" alt="Screenshot 2023-11-02 at 10 34 39 AM" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/624ab021-3fa7-4a5b-92de-a847631882af"></li>
-            <li>This tends to be the commands put into a notepad to scrape websites. Scraping tends to be unethical as competing businesses can acquire all the data of the site, like advertisement, html format of the website, certain downloads or hyperlinks, and much more. So a lot of high end businesses tend to block scraping, an example of such sites could be streaming platforms(Netflix, Hulu, Crunchyroll, etc.), Sale businesses, government agencies, and much more.</li>
-            <li>What levels of protection could be made to. secure PowerShell to stop any malware from gaining access to powershell?</li>
+            <li>This tends to be the commands put into a notepad to scrape websites. Scraping tends to be unethical as competing businesses can acquire all the data of the site, like advertisement, HTML format of the website, certain downloads or hyperlinks, and much more. So a lot of high-end businesses tend to block scraping, an example of such sites could be streaming platforms(Netflix, Hulu, Crunchyroll, etc.), Sales businesses, government agencies, and much more.</li>
+            <li>What levels of protection could be made to. secure PowerShell to stop any malware from gaining access to PowerShell?</li>
+        </ul>
+        <h1>Script lab #2</h1>
+        <ul>
+            <li>Deliverable-1:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/410482f7-639b-4a7f-b73f-631409408507"></li>
+            <li>Deliverable-2:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/92bfe921-3ddf-41d7-9ddc-8b0a1a80d2a3"></li>
+            <li>Deliverable-3:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/ad5137f7-7a57-4137-9428-9c8ea994f206"></li>
+            <li>Deliverable-4:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/0aad6416-6258-45d8-8155-0bfa1f75d2bb"></li>
         </ul>
     </body>
 </html>
