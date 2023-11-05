@@ -371,5 +371,12 @@
             <li>Deliverable-4:</li>
             <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/0aad6416-6258-45d8-8155-0bfa1f75d2bb"></li>
         </ul>
+        <h1>Script Lab #2 Journal</h1>
+        <ul>
+            <li>Most linux operating systems use bash as their default shell. While running a script, it's useful to put something like #! or "shebang" to designate what interpreter to run the rest of the script. The # is used to identify what type of script is going to be run, known as a preface comment. We used bash scripting two ways in the lab, one was to use a script to ask for a name and then output that name along with another line of text. The second was a bash script to determine if a file is in a certain location by outputting "true" or "false." Bash scripting can also be used in a more complex format, like how we copied and pasted a bash script to see the weather forecast.</li>
+            <li>Python, being another powerful coding language, is highly used for automation. It can be used to change the format of a file to allow it to be imported into an application, it can be used in the scenario when an application is upgraded and the data needs to be converted, and so on. In the lab, we used python to convert our names into pig latin.</li>
+            <li></li>
+            <li></li>
+        </ul>
     </body>
 </html>
