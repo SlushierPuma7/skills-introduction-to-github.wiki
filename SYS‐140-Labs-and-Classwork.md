@@ -375,8 +375,19 @@
         <ul>
             <li>Most linux operating systems use bash as their default shell. While running a script, it's useful to put something like #! or "shebang" to designate what interpreter to run the rest of the script. The # is used to identify what type of script is going to be run, known as a preface comment. We used bash scripting two ways in the lab, one was to use a script to ask for a name and then output that name along with another line of text. The second was a bash script to determine if a file is in a certain location by outputting "true" or "false." Bash scripting can also be used in a more complex format, like how we copied and pasted a bash script to see the weather forecast.</li>
             <li>Python, being another powerful coding language, is highly used for automation. It can be used to change the format of a file to allow it to be imported into an application, it can be used in the scenario when an application is upgraded and the data needs to be converted, and so on. In the lab, we used python to convert our names into pig latin.</li>
-            <li></li>
-            <li></li>
+        </ul>
+        <h1>Linux File Permissions Lab</h1>
+        <ul>
+            <li>Deliverable-1:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/dc65c478-51c5-49ff-9e82-5f8d43e58701"></li>
+            <li>Deliverable-2:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/d3c8801b-457c-4a59-87b8-9ddae733ae0e"></li>
+            <li>Deliverable-3:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/bc770856-0fb2-4ef6-8069-65a28968a188"></li>
+            <li>Deliverable-4:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/b9e701f0-fc7b-4b9e-aa5e-b0b80063a63f"></li>
+            <li>Deliverable-5:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/8effda08-589c-4d6e-a4a4-5b619e9f9e9b"></li>
         </ul>
     </body>
 </html>
