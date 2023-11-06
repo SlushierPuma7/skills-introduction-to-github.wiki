@@ -389,5 +389,18 @@
             <li>Deliverable-5:</li>
             <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/8effda08-589c-4d6e-a4a4-5b619e9f9e9b"></li>
         </ul>
+        <h1>Backdorrs and stealing User Creds Lab</h1>
+        <ul>
+            <li>Deliverable-1:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/8cad4297-0537-4664-8c60-4e38dd614dc9"></li>
+            <li>Deliverable-2:</li>
+            <li>The hashing algorithm used is yescrypt.</li>
+            <li>Deliverable-3:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/ee4cb728-0b43-4e29-bb11-aed5c5cbac3d"></li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/990946ac-a343-4960-8170-9efd1c1f64fa"></li>
+            <li>Deliverable-4:</li>
+            <li>$y$j9T$b1.6ACffaDfgVtutVW8U00$B0Dq3iIbll/xuvHRAZY3X9i/Q1MLP5GW2yfuv1epW/2:19646:0:99999:7::: / areinsburrow:x:1000:1000:areinsburrow,,,:/home/areinsburrow:/bin/bash</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/f64ed467-b221-475e-961d-47819efe1fb5"></li>
+        </ul>
     </body>
 </html>
