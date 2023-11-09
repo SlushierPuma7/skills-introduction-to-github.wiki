@@ -404,13 +404,20 @@
         </ul>
         <h1>Hash and Password lab</h1>
         <ul>
+            <li>Deliverable-1:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/d0f85c0d-b41b-4096-8484-1a51648ba1c3"></li>
+            <li>Deliverable-2:</li>
+            <li>The hash values are completely different.</li>
+            <li>There are 32 characters in a md5 hash value.</li>
+            <li>Adding the salt values did not change the length of the hash value.</li>
+            <li>Deliverable-3:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/1c7f031b-37d1-448f-86d3-7475524a673c"></li>
+            <li>$y = YesCrypt algorithm<br>$j9T = A configuration for YesCrypt algorithm<br>$thVUCcCzQozwQh.2JyVRs. = salt<br>$T0FS1BRAcGSTCGldig/Ji2CbWc3bLVV8Ym1wEPDcIw1 = password</li>
+            <li>Deliverable-4:</li>
+            <li><img alt="deliv4" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/e442e315-c4d0-431b-82ae-f5c99740fb2c"></li>
+            <li>Deliverable-5:</li>
             <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
+            <li>Deliverable-6:</li>
             <li></li>
         </ul>
     </body>
