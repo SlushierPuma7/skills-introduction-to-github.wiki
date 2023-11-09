@@ -402,5 +402,16 @@
             <li>$y$j9T$b1.6ACffaDfgVtutVW8U00$B0Dq3iIbll/xuvHRAZY3X9i/Q1MLP5GW2yfuv1epW/2:19646:0:99999:7::: / areinsburrow:x:1000:1000:areinsburrow,,,:/home/areinsburrow:/bin/bash</li>
             <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/f64ed467-b221-475e-961d-47819efe1fb5"></li>
         </ul>
+        <h1>Hash and Password lab</h1>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
     </body>
 </html>
