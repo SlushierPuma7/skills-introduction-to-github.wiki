@@ -416,9 +416,9 @@
             <li>Deliverable-4:</li>
             <li><img alt="deliv4" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/e442e315-c4d0-431b-82ae-f5c99740fb2c"></li>
             <li>Deliverable-5:</li>
-            <li></li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/a10feae7-bb49-435f-8a2d-bdc62e71453e"><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/73fe9085-f89b-4c13-a6d3-6d3b8dad4644"></li>
             <li>Deliverable-6:</li>
-            <li></li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/3bcb554f-c8ba-49f5-a543-a1402b6e5e90"></li>
         </ul>
     </body>
 </html>
