@@ -421,5 +421,28 @@
             <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/3bcb554f-c8ba-49f5-a543-a1402b6e5e90"></li>
             <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/4b7d68f1-6e9c-4d51-8f83-0980106677f9"></li>
         </ul>
+        <h1>Forensic Lab</h1>
+        <ul>
+            <li>Deliverable-1:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/2fdb5cec-dbd8-4809-b136-21db802a1b20"></li>
+            <li>Deliverable-2:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/a08388a8-e9b4-43ab-a169-1ed31a04e5f3"></li>
+            <li>I see 2 files wih the extension .JPG</li>
+            <li>I see 1 file with the extension .mp3</li>
+            <li>Deliverable-3:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/e264efcb-b49c-4faf-8c33-ee3bcb39fda0"></li>
+            <li>Deliverable-4:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/f76a56cf-6a2d-4074-b915-7e5c93847ed4"></li>
+            <li>Deliverable-5:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/e840cc4d-3ec2-4eb6-9833-49574005abcd"></li>
+            <li>Deliverable-6:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/8d53de9e-3cad-4e5e-a1f4-f29dd7924c45"></li>
+            <li>Deliverable-7:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/05979378-9acc-4292-8c00-e72d75d9132d"></li>
+            <li>Deliverable-8:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/abdca2dd-ffa1-4167-a0fd-9905ca835492"></li>
+            <li>Deliverable-9:</li>
+            <li>It seems like there are 4 image files that could still be recovered by a forensic tool.</li>
+        </ul>
     </body>
 </html>
