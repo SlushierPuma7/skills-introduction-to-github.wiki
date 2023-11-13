@@ -444,5 +444,9 @@
             <li>Deliverable-9:</li>
             <li>It seems like there are 4 image files that could still be recovered by a forensic tool.</li>
         </ul>
+        <h1>Forensic Lab Journal</h1>
+        <ul>
+            <li>There were a few tools used in this lab. We used fls, fcat, string, tail, and grep. Starting with fls, this tool is a tool that can display files in a disk or disk image. This tool can even view deleted files, but can also look at most of the data within a file. The next tool used was fcat, we used this tool to export files onto the VM and it was also used to look at the md5 hash of the given file. Another use of the fcat file is to look at what is in a file. The next command used was the string command where the command looks for printable strings in a file. A string is any printable sequence with 4 or more characters. The next command used was the tail command where it will print out the last 10 lines in a file and we used it in coordination with the string file. The last tool used was teh grep command. This command allowed us to look at a specific file type within the string file. This allowed us to see four deleted JFIF files that could be recovered by a forensic tool.<br>The practical use of these tools would be put into practice when there was a device where the image could be captured. This device could be in a corporation and be a part of an investigation or it could be a device that is part of a criminal investigation. Wherever this tool was needed, all you would need is access to the disk or disk image and you would be able to run these tools listed above to find out what specific files are, if a file is actually a .mp3, and whether there were any deleted files that could help in the investigation or case. The only thing left to do when a deleted file is found would be to use a forensic tool such as AXIOM to recover the deleted files.</li>
+        </ul>
     </body>
 </html>
