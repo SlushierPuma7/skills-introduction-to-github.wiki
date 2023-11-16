@@ -462,9 +462,21 @@
             </li>
             <li>What is a write-blocker and how is it used during imaging a hard disk?
                 <ul>
-                    <li>A write-blocker is a tool or device that makes it so that anyone accessing an image or device has only read-only access. This helps to protect the integrity of the image by not allowing any tampering or manipulation of the data. This tool is used when imaging a card disk mostly because imaging is done during an investigation and if you have access to editing, there is a change you could accidentally mess with the data making it unusable in the court of law.</li>
+                    <li>A write-blocker is a tool or device that makes it so that anyone accessing an image or device has only read-only access. This helps to protect the integrity of the image by not allowing any tampering or manipulation of the data. This tool is used when imaging a card disk mostly because imaging is done during an investigation and if you have access to editing, there is a chance you could accidentally mess with the data making it unusable in a court of law.</li>
                 </ul>
             </li>
         </ol>
+        <h1>Foresnics Lab 2</h1>
+        <ul>
+            <li>Deliverable-1:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/e73d7c64-30ab-4750-b481-c416fd5b0bbf"></li>
+            <li>The images are authentic and real besides lily and _verseer. lily is actually a pdf file and _verseer has been deleted.</li>
+            <li>Deliverable-2:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/acf55d65-0a74-44a9-bfe3-0585f4d8f599"></li>
+            <li>Deliverable-3:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/edaa0145-f3af-42b4-b117-0627d0f5d042"></li>
+            <li>Deliverable-4:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/5d48f486-6455-4a82-a930-da223a967af3"></li>
+        </ul>
     </body>
 </html>
