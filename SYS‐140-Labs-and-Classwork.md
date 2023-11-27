@@ -478,5 +478,16 @@
             <li>Deliverable-4:</li>
             <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/5d48f486-6455-4a82-a930-da223a967af3"></li>
         </ul>
+        <h1>Windows Access Security and PowerShell</h1>
+        <ul>
+            <li>Deliverable-1:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/ccc7c069-694c-4cef-9c96-8cee1f008918"></li>
+            <li>Deliverable-2:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/07c0f1f7-9570-4896-bf62-f50535bf2b8c"></li>
+            <li>Deliverable-3:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/e2b4bcb5-a8c6-48d0-a468-b08ee7abaa05"></li>
+            <li>Deliverable-4:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/eba37832-63b6-414d-9bc4-22651565af40"></li>
+        </ul>
     </body>
 </html>
