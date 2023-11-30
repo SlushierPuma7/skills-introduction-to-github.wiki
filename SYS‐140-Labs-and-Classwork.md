@@ -489,5 +489,25 @@
             <li>Deliverable-4:</li>
             <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/eba37832-63b6-414d-9bc4-22651565af40"></li>
         </ul>
+        <h1>Windows Apache Logs Lab</h1>
+        <ul>
+            <li>Deliverable-1:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/1d32559b-7d32-4580-9e41-88c195eaf3e9"></li>
+            <li>Deliverable-2:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/8fc65d17-c5c5-40ab-8423-b962f512f5bb"></li>
+            <li>Deliverable-3:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/f9312cc1-70bd-4fb4-971d-794a4c590750"></li>
+            <li>Deliverable-4:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/4cb7adc6-251d-4398-ac19-78de6c1b92e0"></li>
+            <li>Deliverable-5:</li>
+            <li>
+                <ul>
+                    <li>What is HTTP 404: This code means that the server couldn't find the client-requested webpage.</li>
+                    <li>What is HTTP 200: This code means that the request succeeded.</li>
+                    <li>What is HTTP 302: This code means that the resource requested has been temporarily moved to the URL given.</li>
+                    <li>What is HTTP 400: This piece of code indicates that the server us unable or unwilling to handle a request deemed as a client error.</li>
+                </ul>
+            </li>
+        </ul>
     </body>
 </html>
