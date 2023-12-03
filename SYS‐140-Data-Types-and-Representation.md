@@ -2,12 +2,12 @@
     <body>
         <h1>SYS-140 System Fundamentals</h1>
         <p><b>Data Types and Representation</b></p>
-        <p><b>Binary to Decimal</b></p>
+        <h1><b>Binary to Decimal</b></h1>
         <ul>
             <li>Binary is the computing language for computers/machines and can be used in a numerical format as 2^n starting at 0 and going 
             in sequential order from right to left, like a manga.</li>
         </ul>
-        <p><b>Videos(Reading)</b></p>
+        <h1><b>Videos(Reading)</b></h1>
         <ul>
             <li>Base 10 is a decimal radix using digits from 0-9.</li>
             <li>Base 2 is binary radix using digits from 0-1.</li>
@@ -22,7 +22,7 @@
             the value is going to be negative.</li>
             <li>So, when the sign bit is 1, the value will be negative; when it's 0, the value will be positive.</li>
         </ul>
-        <p><b>Processors</b></p>
+        <h1><b>Processors</b></h1>
         <ul>
             <li>Processor is also called Central Processing Unit(CPU) or Microprocessor.</li>
             <li>Processor speed measured in Gigahertz.</li>
@@ -39,13 +39,13 @@
             <li>Chipsets: Allows certain features on the computer. It controls Motherboard memory, type of RAM, and motherboard 
             compatibility.</li>
         </ul>
-        <p><b>Data Types and Representation</b></p>
+        <h1><b>Data Types and Representation</b></h1>
         <ul>
             <li>ASCII: requires seven bits for each character.</li>
             <li>EBCDIC: 8-bit coding system that has 4 zone bits. EBCDIC stands for Extended Binary Coded Decimal Interchange Code.</li>
             <li>Data isn't deleted, just overwritten. When you hit delete, it's just removed from the storage system. If you want to get it back, you have to stop the disk and search for it.</li>
         </ul>
-        <p><b>CPU Processors</b></p>
+        <h1><b>CPU Processors</b></h1>
         <ul>
             <li>The clock sends out pulses to tell each program how fast it can run</li>
             <li>Limit the pulses to prevent overheating.</li>
@@ -65,7 +65,7 @@
             <li>Flags help us to understand the situation and track.</li>
             <li></li>
         </ul>
-        <p><b>Memory</b></p>
+        <h1><b>Memory</b></h1>
         <ul>
             <li>There are two main types of memory, random-Access Memory(RAM) and Read-Only Memory(ROM).</li>
             <li>Ram is found on adapters, it can be changed, it's volatile( data leaves when there is no power), holds running applications, it's found on the motherboard, and stores part of the running OS.</li>
@@ -94,7 +94,7 @@
             <li>Free: Available memory to be used.</li>
             <li>Flash Memory: type of nonvolatile, solid-state memory that continues to hold data even when the computer is turned off.</li>
         </ul>
-        <p><b>Storage</b></p>
+        <h1><b>Storage</b></h1>
         <ul>
             <li>Hard drives store more data than flash drives and move data quicker than tape drives.</li>
             <li>Hard drives can be placed in external enclosures and connected using a variety of ports.</li>
@@ -110,13 +110,13 @@
             <li>Sector: the smallest amount of storage space on a disk or platter, holding 512 bytes of data.</li>
             <li>Drive Array: the use of two or more hard drives configured for speed, redundancy, or both.</li>
         </ul>
-        <p><b>Secondary Storage</b></p>
+        <h1><b>Secondary Storage</b></h1>
         <ul>
             <li>Hard drive Interface: IDE(basically gone), SATA(Popular), M2(New) (SCSI(Servers)</li>
             <li>Hard drive Internals: Lots of internal parts, Magnetic head reads disk, Each part in the ring it a tract and every section within it is a sector. Problem is that it requires time because the disk is moving and the head is moving.</li>
             <li>Limitations: Speed and space is limited. Solution is to use more disks.</li>
         </ul>
-        <p><b>Computer Design and Troubleshooting</b></p>
+        <h1><b>Computer Design and Troubleshooting</b></h1>
         <ul>
             <li>CAD and Cam design workstations tend to include powerful multi core processors, Maximum system RAM, High-end video cards with maximum video RAM and graphics processing unit(GPU), Large display or dual display, Large capacity hard drives and an SSD, Possible peripherals include digital tablets, scanners, plotters, and 3d printers, and Quality mouse or input device.</li>
             <li>Gaming PCs tend to include Powerful multi-core processors, High-end video cards with maximum video RAM and specialized GPU, High-definition sound card and speakers, High-end system cooling, Large amount of RAM, Large display or dual displays, Quality mouse, and possible gaming console.</li>
@@ -128,22 +128,29 @@
             <li>Test the theory to determine cause, Establish a plan of action and implement the solution, verify full system functionality and implement preventive measures, and Document findings, Actions, and Outcomes and provide feedback.</li>
 <img width="645" alt="Screenshot 2023-09-30 at 7 12 42 PM" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/e50fe5cb-f23f-4934-8589-4d5b24a7867c">
         </ul>
-        <p><b>System Utilities</b></p>
+        <h1><b>System Utilities</b></h1>
         <ul>
             <li>We need system Utilities to maintain the computer because a lot of tasks are running simultaneously. </li>
             <li>We need tools to do and find out stuff and if you combine tools with automation, it becomes quite powerful.</li>
         </ul>
-        <p><b>Network</b></p>
+        <h1><b>Network</b></h1>
         <ul>
             <li> Champlain College uses both a MAN and WAN Network connection. The MAN is being said because multiple building connect to the same Wi-Fi on a college campus, and each building has its own LAN which makes up a MAN. There is also a Champlain Wi-fi connection at the Leahy center which would make it a WAN because it is a connection over a wide geographical area.</li>
             <li>The OSI model is better at describing a network because it is more generic and is a step by step process that is easier to follow and understand. The OSI is a more comprehensive network framework. It also is easier to find difficulties within because you would only have to look at the specific layer that there was an issue. The TCP/IP protocol is useful for addressing specific communication problems. It is mostly about end-to-end data communication focusing on the "specifics on how data should be transmitted, addressed packetized, routed, and ultimately received." (https://www.itbriefcase.net/tcpip-vs-osi-which-is-the-better-network-communication-model)</li>
             <li>The good thing about the Class A network id would be the amount of devices and computers that would be capable of being on the network. A class A network Id can have 16,777,214 host addresses meaning that is the number of devices that can be connected as every device has a host address. The only thing I see that could be a disadvantage would be that a Class A network is meant for massive corporations and Champlain is a smaller College that doesn't have need for the huge amount of host names and unique ip addresses that come with it.</li>
             <li>If there is an issue with connectivity, you can use the ping command to test to see of there is communication between the host computer and the server. You can also test by pinging another server to determine where the issue lies. Another thing that you could is that you could use the command tracert to display the path of a packet and it could be used to determine where the issue went wrong. Following the OSI model to determine which layer there is an issue would also be smart. As you are going through with the methods above. You can start checking off levels where there isn't an issue. If there is a DNS problem, where the site can't be reached by name, but by IP address, you can use the command nslookup (www.###.###) to determine the ip address.</li>
         </ul>
-        <p><b>Scripting</b></p>
+        <h1><b>Scripting</b></h1>
         <ul>
             <li>Scripting is a series of written instructions and commands that a computer executes in a sequential manner. Scripts are used in a variety of areas, such as web development, system administration, data analysis, and game development. Scripting is a highly used form of coding because of its flexibility, readability, and wide range of applications. Applications such as Linux, command prompt, terminal, and other operating systems are often used for automation, processing data, and building applications.
 There are a variety of ways where scripting can be put into use. You can use a process of setting commands in a text file or creating a text file using “nano” and then using the command “bash” on those text files with commands to execute all of the commands in sequential order. Another way to script is to download files consisting of scripts or search how to make them yourself. Processing data, another use for scripting, allows for the user to process their computer inputs and outputs, find errors, manage files, and easily find details about the computer and operating system.</li>
         </ul>
+        <h1><b>Client Server Architecture</b></h1>
+        <ol>
+            <li>Client-server architecture is a computing model that divides the functions of a computer program or application into two distinct roles: the client and the server. These roles represent the relationship and interaction between different devices or processes in a networked environment. The client is the device, application, or process that requests services or resources from the server and it initiates the communication by sending requests to the server. The server is a powerful computer or software that that provides services or resources in accordance to the client request.</li>
+            <li>PHP and ASP are server-side scripting languages, so the code is executed on the server. The client will make a request to a web server that hosts PHP or ASP applications, and then the server will process the code and will send the results to the clients browser usually through HTML, CSS, or other client-side languages. Clients do not have direct access to ASP or PHP through a web browser because the server processes the code and sends the results as a client-side language.</li>
+            <li>Javascript is a client-side scripting language, so the code is executed on the client's browser. When the user visits a website, the server will send HTML, CSS, and Javascript code to to the browser in which the browser will interpret and execute the Javascript locally on the user's machine. The client-side does have access to the Javascript through developer tools meaning the Javascript can be seen through the web browser.</li>
+            <li>Client-side storage refers to the ability of the web browser to store data on the user's device rather than on the server. Cookies and IndexedDB are both used for client-side storage. Cookies are simpler and have limitations on data capacity and structure. IndexedDB, on the other hand, is more powerful, supports larger datasets, and is suitable for applications with more complex storage requirements.</li>
+        </ol>
     </body>
 </html>
