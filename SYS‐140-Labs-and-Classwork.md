@@ -509,5 +509,18 @@
                 </ul>
             </li>
         </ul>
+        <h1>Client and Server Side Code Lab</h1>
+        <ul>
+            <li>Deliverable-1:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/d6f1142f-86ea-4409-98e4-c5f701fdaa7c"></li>
+            <li>Deliverable-2:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/3f549387-cc3c-498e-8e53-0e1b42d95be0"></li>
+            <li>Deliverable-3:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/f5fcb131-4432-4e1f-b5b9-87d4ba6f8126"></li>
+            <li>Deliverable-4:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/52cd36f0-7d83-4423-85f2-b2a86ea094e1"></li>
+            <li>Deliverable-5:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/605d032e-f0b4-489d-9856-ef812c0e5d07"></li>
+        </ul>       
     </body>
 </html>
