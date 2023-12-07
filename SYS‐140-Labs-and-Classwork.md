@@ -521,6 +521,17 @@
             <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/52cd36f0-7d83-4423-85f2-b2a86ea094e1"></li>
             <li>Deliverable-5:</li>
             <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/605d032e-f0b4-489d-9856-ef812c0e5d07"></li>
-        </ul>       
+        </ul>
+        <h1>Client Side Storage</h1>
+        <ul>
+            <li>Deliverable-1:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/a9d633bc-e99a-44e9-a911-2c7711b7c06c"></li>
+            <li>Deliverable-2:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/634224ed-2550-499d-81a3-d9baf47aa952"></li>
+            <li>Deliverable-3:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/891f6c2e-09a3-4b59-977b-2a84465b7ac1"></li>
+            <li>Deliverable-4:</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/skills-introduction-to-github/assets/139382723/8722b512-cd9f-46f8-8902-d0caaa8cec7e"></li>
+        </ul>
     </body>
 </html>
